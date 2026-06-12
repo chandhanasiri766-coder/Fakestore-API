@@ -1,0 +1,270 @@
+<html>
+<head>
+<title>TestNG:  API Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>API Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>38/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Jun 12 12:07:54 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>27 seconds (27285 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testcases.UserTests.testCreateUser()'><b>testCreateUser</b><br>Test class: testcases.UserTests<br>Test method: Test to create a new user</td>
+<td></td>
+<td>0</td>
+<td>testcases.UserTests@3c9c0d96</td></tr>
+<tr>
+<td title='testcases.LoginTests.testInvalidUserLogin()'><b>testInvalidUserLogin</b><br>Test class: testcases.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>testcases.LoginTests@31dadd46</td></tr>
+<tr>
+<td title='testcases.SchemaTests.testCartSchema()'><b>testCartSchema</b><br>Test class: testcases.SchemaTests</td>
+<td></td>
+<td>0</td>
+<td>testcases.SchemaTests@4ed5eb72</td></tr>
+<tr>
+<td title='testcases.ProductTests.testGetProducstByCategory()'><b>testGetProducstByCategory</b><br>Test class: testcases.ProductTests<br>Test method: Test products by category</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductTests@6d025197</td></tr>
+<tr>
+<td title='testcases.ProductTests.testGetProductbyId()'><b>testGetProductbyId</b><br>Test class: testcases.ProductTests<br>Test method: Test to retrive a single product by ID</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductTests@6d025197</td></tr>
+<tr>
+<td title='testcases.ProductDDT.testAddNewProduct()'><b>testAddNewProduct</b><br>Test class: testcases.ProductDDT<br>Parameters: {title=Gaming Keyboard, price=49.99, description=Mechanical gaming keyboard with RGB backlight., image=https://i.pravatar.cc/101, category=electronic}</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductDDT@6eb2384f</td></tr>
+<tr>
+<td title='testcases.ProductTests.testGetLimitedProducts()'><b>testGetLimitedProducts</b><br>Test class: testcases.ProductTests<br>Test method: Test to retrive a limited number of products</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductTests@6d025197</td></tr>
+<tr>
+<td title='testcases.CartTests.testGetCartsSorted()'><b>testGetCartsSorted</b><br>Test class: testcases.CartTests</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartTests@3a4621bd</td></tr>
+<tr>
+<td title='testcases.CartTests.testGetAllCarts()'><b>testGetAllCarts</b><br>Test class: testcases.CartTests</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartTests@3a4621bd</td></tr>
+<tr>
+<td title='testcases.CartTests.testUpdateCart()'><b>testUpdateCart</b><br>Test class: testcases.CartTests</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartTests@3a4621bd</td></tr>
+<tr>
+<td title='testcases.UserTests.testGetUserById()'><b>testGetUserById</b><br>Test class: testcases.UserTests<br>Test method: Test to fetch a specific user by ID</td>
+<td></td>
+<td>0</td>
+<td>testcases.UserTests@3c9c0d96</td></tr>
+<tr>
+<td title='testcases.ProductTests.testGetAllProducts()'><b>testGetAllProducts</b><br>Test class: testcases.ProductTests<br>Test method: Test to retrive all the prodcuts</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductTests@6d025197</td></tr>
+<tr>
+<td title='testcases.CartTests.testGetCartById()'><b>testGetCartById</b><br>Test class: testcases.CartTests</td>
+<td></td>
+<td>1</td>
+<td>testcases.CartTests@3a4621bd</td></tr>
+<tr>
+<td title='testcases.SchemaTests.testUserSchema()'><b>testUserSchema</b><br>Test class: testcases.SchemaTests</td>
+<td></td>
+<td>0</td>
+<td>testcases.SchemaTests@4ed5eb72</td></tr>
+<tr>
+<td title='testcases.SchemaTests.testProductSchema()'><b>testProductSchema</b><br>Test class: testcases.SchemaTests</td>
+<td></td>
+<td>0</td>
+<td>testcases.SchemaTests@4ed5eb72</td></tr>
+<tr>
+<td title='testcases.CartTests.testGetUserCart()'><b>testGetUserCart</b><br>Test class: testcases.CartTests</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartTests@3a4621bd</td></tr>
+<tr>
+<td title='testcases.CartTests.testGetCartsWithLimit()'><b>testGetCartsWithLimit</b><br>Test class: testcases.CartTests</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartTests@3a4621bd</td></tr>
+<tr>
+<td title='testcases.ProductTests.testGetSortedProductsAsc()'><b>testGetSortedProductsAsc</b><br>Test class: testcases.ProductTests<br>Test method: Test to retreive products sorted in Ascending order</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductTests@6d025197</td></tr>
+<tr>
+<td title='testcases.UserTests.testGetUsersSortedAsc()'><b>testGetUsersSortedAsc</b><br>Test class: testcases.UserTests<br>Test method: Test to fetch users sorted in ascending order</td>
+<td></td>
+<td>0</td>
+<td>testcases.UserTests@3c9c0d96</td></tr>
+<tr>
+<td title='testcases.ProductDDT.testAddNewProduct()'><b>testAddNewProduct</b><br>Test class: testcases.ProductDDT<br>Parameters: {title=Portable Speaker, price=39.99, description=Waterproof Bluetooth speaker with 12-hour battery life., image=https://i.pravatar.cc/104, category=audio}</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductDDT@6eb2384f</td></tr>
+<tr>
+<td title='testcases.CartTests.testCreateCart()'><b>testCreateCart</b><br>Test class: testcases.CartTests</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartTests@3a4621bd</td></tr>
+<tr>
+<td title='testcases.ProductTests.testGetSortedProducts()'><b>testGetSortedProducts</b><br>Test class: testcases.ProductTests<br>Test method: Test to retreive products sorted in descending order</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductTests@6d025197</td></tr>
+<tr>
+<td title='testcases.UserTests.testGetAllUsers()'><b>testGetAllUsers</b><br>Test class: testcases.UserTests<br>Test method: Fetch all the users</td>
+<td></td>
+<td>0</td>
+<td>testcases.UserTests@3c9c0d96</td></tr>
+<tr>
+<td title='testcases.UserTests.testDeleteUser()'><b>testDeleteUser</b><br>Test class: testcases.UserTests<br>Test method: Delete user</td>
+<td></td>
+<td>0</td>
+<td>testcases.UserTests@3c9c0d96</td></tr>
+<tr>
+<td title='testcases.CartTests.testGetCartsByDateRange()'><b>testGetCartsByDateRange</b><br>Test class: testcases.CartTests</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartTests@3a4621bd</td></tr>
+<tr>
+<td title='testcases.LoginTests.testValidUserLogin()'><b>testValidUserLogin</b><br>Test class: testcases.LoginTests</td>
+<td></td>
+<td>0</td>
+<td>testcases.LoginTests@31dadd46</td></tr>
+<tr>
+<td title='testcases.CartTests.testGetCartsSortedAsc()'><b>testGetCartsSortedAsc</b><br>Test class: testcases.CartTests</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartTests@3a4621bd</td></tr>
+<tr>
+<td title='testcases.ProductDDT.testAddNewProduct()'><b>testAddNewProduct</b><br>Test class: testcases.ProductDDT<br>Parameters: {title=Smart Watch, price=129.99, description=Fitness smartwatch with heart rate monitor and GPS., image=https://i.pravatar.cc/103, category=wearables}</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductDDT@6eb2384f</td></tr>
+<tr>
+<td title='testcases.ProductTests.testAddNewProduct()'><b>testAddNewProduct</b><br>Test class: testcases.ProductTests<br>Test method: Test to add a new product</td>
+<td></td>
+<td>3</td>
+<td>testcases.ProductTests@6d025197</td></tr>
+<tr>
+<td title='testcases.ProductTests.testGetAllCategories()'><b>testGetAllCategories</b><br>Test class: testcases.ProductTests<br>Test method: Test to get all product categories</td>
+<td></td>
+<td>1</td>
+<td>testcases.ProductTests@6d025197</td></tr>
+<tr>
+<td title='testcases.UserTests.testGetUsersWithLimit()'><b>testGetUsersWithLimit</b><br>Test class: testcases.UserTests<br>Test method: Test to fetch a limited number of users</td>
+<td></td>
+<td>0</td>
+<td>testcases.UserTests@3c9c0d96</td></tr>
+<tr>
+<td title='testcases.ProductDDT.testAddNewProduct()'><b>testAddNewProduct</b><br>Test class: testcases.ProductDDT<br>Parameters: {title=Bluetooth Headphones, price=79.99, description=Noise-canceling over-ear headphones with deep bass., image=https://i.pravatar.cc/102, category=electronics}</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductDDT@6eb2384f</td></tr>
+<tr>
+<td title='testcases.CartTests.testDeleteCart()'><b>testDeleteCart</b><br>Test class: testcases.CartTests</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartTests@3a4621bd</td></tr>
+<tr>
+<td title='testcases.ProductTests.testDeleteProduct()'><b>testDeleteProduct</b><br>Test class: testcases.ProductTests<br>Test method: Test to delete a product</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductTests@6d025197</td></tr>
+<tr>
+<td title='testcases.ProductTests.testUpdateProduct()'><b>testUpdateProduct</b><br>Test class: testcases.ProductTests<br>Test method: Test to update an existing product</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductTests@6d025197</td></tr>
+<tr>
+<td title='testcases.UserTests.testGetUsersSorted()'><b>testGetUsersSorted</b><br>Test class: testcases.UserTests<br>Test method: Test to fetch users sorted in descending order</td>
+<td></td>
+<td>0</td>
+<td>testcases.UserTests@3c9c0d96</td></tr>
+<tr>
+<td title='testcases.ProductDDT.testAddNewProduct()'><b>testAddNewProduct</b><br>Test class: testcases.ProductDDT<br>Parameters: {title=Wireless Mouse, price=25.99, description=Ergonomic wireless mouse with adjustable DPI., image=https://i.pravatar.cc/100, category=electronic}</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductDDT@6eb2384f</td></tr>
+<tr>
+<td title='testcases.UserTests.testUpdateUser()'><b>testUpdateUser</b><br>Test class: testcases.UserTests<br>Test method: Test to update user</td>
+<td></td>
+<td>0</td>
+<td>testcases.UserTests@3c9c0d96</td></tr>
+</table><p>
+</body>
+</html>
